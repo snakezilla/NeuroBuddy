@@ -1,0 +1,57 @@
+{
+  "id": "brush_teeth",
+  "title": "Brush Teeth",
+  "retriesPerStep": 2,
+  "steps": [
+    {
+      "id": "prep",
+      "prompt": "Grab your toothbrush and toothpaste.",
+      "goal": "Child holds both items near the sink.",
+      "hints": [
+        "They might be in the blue cup by the faucet.",
+        "Hold the handle and tube in separate hands."
+      ],
+      "completionKeywords": ["ready", "got it", "done"]
+    },
+    {
+      "id": "paste",
+      "prompt": "Squeeze a pea-sized dot of toothpaste onto the bristles.",
+      "goal": "Paste lands neatly on the brush.",
+      "hints": [
+        "A pea is the size of your pinky nail.",
+        "Stop squeezing once the dot touches the bristles."
+      ],
+      "completionKeywords": ["done", "paste on"]
+    },
+    {
+      "id": "scrub_top",
+      "prompt": "Brush the top teeth in tiny circles for ten seconds.",
+      "goal": "Gentle circles across the top row.",
+      "hints": [
+        "Count slowly to ten while brushing.",
+        "Keep the circles light so gums feel ok."
+      ],
+      "completionKeywords": ["top done", "finished", "ten"]
+    },
+    {
+      "id": "scrub_bottom",
+      "prompt": "Move to the bottom teeth and make the same tiny circles.",
+      "goal": "Bottom row brushes evenly.",
+      "hints": [
+        "Touch every tooth like a train on a track.",
+        "If foam builds up, it means you are brushing."
+      ],
+      "completionKeywords": ["bottom done", "finished"]
+    },
+    {
+      "id": "rinse",
+      "prompt": "Rinse your mouth and toothbrush, then put things away.",
+      "goal": "Sink stays tidy and supplies go back.",
+      "hints": [
+        "Sip, swish, spit, then tap the brush dry.",
+        "Put the cap on the toothpaste."
+      ],
+      "completionKeywords": ["done", "finished", "all clean"]
+    }
+  ]
+}
